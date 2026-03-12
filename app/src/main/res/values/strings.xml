@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">NOREEL</string>
+    <string name="accessibility_service_label">NOREEL - Block Reels</string>
+    <string name="accessibility_service_description">NOREEL uses Accessibility Services to detect and block Reels, Shorts, and short-form video content in social media apps. No data is collected or transmitted.</string>
+</resources>
